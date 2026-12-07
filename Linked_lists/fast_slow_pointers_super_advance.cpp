@@ -36,7 +36,7 @@ void create_cycle(Node* &head, int value){
         cycleNode = cycleNode -> next;
     }
     if (cycleNode != nullptr){
-        cycleNode -> next = temp;
+        temp -> next = cycleNode;
     }
 }
 Node* find_cycle_start(Node* head){
